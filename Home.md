@@ -48,6 +48,10 @@ redis 原理深度历险及应用实践笔记：
 	bf.add key1 A B C 
 	bf.mexits A B N 
 	
+6.HyperLogLog  （大数据场景中非准确计算基数的高效算法）
+	基数计数(cardinality counting)通常用来统计一个集合中不重复的元素个数，例如统计某个网站的UV，或者用户搜索网站的关键词数量。数据分析、网络监控及数据库优化等领域都会涉及到基数计数的需求
+	pfadd pfcount pfmerge
+
 6.GeoHash 地理位置模块，查找附近的车，餐馆，人等
 	业界比较通用的地理位置距离排序算法是 GeoHash 算法，Redis 也使用 GeoHash 算法。
 	将平面切分，然后用52位的整数表示每一个小块。
